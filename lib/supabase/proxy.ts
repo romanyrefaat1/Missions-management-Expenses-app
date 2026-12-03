@@ -64,6 +64,7 @@ export async function updateSession(request: NextRequest) {
     pathname !== "/" &&
     !user &&
     !pathname.startsWith("/login") &&
+    !pathname.startsWith("/x-pay") &&
     !isAuthPath
   ) {
     const url = request.nextUrl.clone();
